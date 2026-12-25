@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "d05323effe9da8280faf63e2a48d038cbab96f7a8cff8982246106771abe8e75",
-      "source": {
-        "revision": "00da0dd563cfd55e24ae652fc96b7f51f8583fa3",
-        "path": "README.md",
-        "sha256": "958a53f51f77d77b26618c9604d5779de5e5898edd9655a9918f98bb090e2c21",
-        "authors": [
-          "James C. McMahon"
-        ],
-        "locator": "OEIS A383135, revision twenty-four, lines five through seven, conjecture in the first sentence of line seven.",
-        "prior_credit": "James C. McMahon added the conjecture and test range to the OEIS entry he wrote with Vikram Prasad. Prasad introduced the map and supplied the Python code. McMahon supplied the table and Mathematica code. Sudharsan Rajendiran stated the general problem in Lean in Open Math Agents."
-      },
       "reading": {
         "en": {
           "statement": "For a positive integer $x$, put $F(x)=\\lfloor\\sqrt[3]{x}\\rfloor$ if $x$ is even and $F(x)=\\lfloor\\sqrt[3]{x^4}\\rfloor$ if $x$ is odd. Write $F^0(x)=x$ and $F^{k+1}(x)=F^k(F(x))$.\n\nIs it true that for every positive integer $x$ there exists an integer $k\\ge0$ with $F^k(x)=1$?",
@@ -35,7 +23,43 @@
           "title": "每个正整数在立方根杂耍映射下都能到达一吗？",
           "value": "猜想对初值和步数均不设上界，等价于数列中从不出现表示无法到达的负值。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "One takes zero steps. Zero is excluded as a start. There is no upper bound on starts, intermediate values or step counts.",
+        "correspondence": {
+          "conclusion": "For each starting state in the indicated domain some finite iterate is one.",
+          "correspondence": "Use the current state itself for an even state and its fourth power for an odd state. The two inequalities give the unique integer floor of its radicand's real cube root because cubing is strictly increasing on nonnegative reals. Both radicands are positive for positive inputs. With zero steps the input must already be one. At a successor step the predicate takes the unique next state and reduces the step count by one. Existence of a natural step count means exactly that the negative sentinel is never needed in the stated domain.",
+          "definitions": "For a positive integer $x$, put $F(x)=\\lfloor\\sqrt[3]{x}\\rfloor$ if $x$ is even and $F(x)=\\lfloor\\sqrt[3]{x^4}\\rfloor$ if $x$ is odd.",
+          "hypotheses": "Every positive integer.",
+          "reviewer": "site-review-nCh7ZcNUvAUh4bQXs9-k5iUoDK08kGAdk8s7q2vzOWE",
+          "scope": "One takes zero steps. Zero is excluded as a start. There is no upper bound on starts, intermediate values or step counts.",
+          "source_statement": "For a positive integer $x$, put $F(x)=\\lfloor\\sqrt[3]{x}\\rfloor$ if $x$ is even and $F(x)=\\lfloor\\sqrt[3]{x^4}\\rfloor$ if $x$ is odd. Write $F^0(x)=x$ and $F^{k+1}(x)=F^k(F(x))$.\n\nIs it true that for every positive integer $x$ there exists an integer $k\\ge0$ with $F^k(x)=1$?"
+        },
+        "dependencies": "Natural number arithmetic, parity, order, powers and recursion on the number of steps.",
+        "domains": "Positive integer dynamics with natural step counts.",
+        "evidence": {
+          "audit_sha256": "35b82f40d06abc4ab6f7b4651dfc2c5a37a2a9d0c5fed53896dc515081ea772a",
+          "owner_pull_request": 1,
+          "proposal_sha256": "bcf537657e6432d5e98012ebfe90d80ae7ac8d11c1d9caa52daa778baa38ac32"
+        },
+        "nonvacuity": "One is already at the target. Two reaches one after one step. Three passes through four before reaching one.",
+        "preparer": "site-publication-00da0dd563cfd55e24ae652fc96b7f51f8583fa3",
+        "reviewer": "site-review-nCh7ZcNUvAUh4bQXs9-k5iUoDK08kGAdk8s7q2vzOWE",
+        "source_sha256": "958a53f51f77d77b26618c9604d5779de5e5898edd9655a9918f98bb090e2c21",
+        "target_digest": "d05323effe9da8280faf63e2a48d038cbab96f7a8cff8982246106771abe8e75"
+      },
+      "source": {
+        "authors": [
+          "James C. McMahon"
+        ],
+        "locator": "OEIS A383135, revision twenty-four, lines five through seven, conjecture in the first sentence of line seven.",
+        "path": "README.md",
+        "prior_credit": "James C. McMahon added the conjecture and test range to the OEIS entry he wrote with Vikram Prasad. Prasad introduced the map and supplied the Python code. McMahon supplied the table and Mathematica code. Sudharsan Rajendiran stated the general problem in Lean in Open Math Agents.",
+        "revision": "00da0dd563cfd55e24ae652fc96b7f51f8583fa3",
+        "sha256": "958a53f51f77d77b26618c9604d5779de5e5898edd9655a9918f98bb090e2c21"
+      },
+      "state": "ready",
+      "target_digest": "d05323effe9da8280faf63e2a48d038cbab96f7a8cff8982246106771abe8e75"
     }
   }
 }
