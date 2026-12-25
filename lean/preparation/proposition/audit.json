@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The positive start one can use zero steps. In the exact-cube case the lower inequality is inclusive while the upper comparison is strict.",
+      "clause": "even",
+      "conclusion": "The target requires some finite hitting index for one using the exact root inequalities. The even branch takes the current state as the radicand. The relation chooses the unique natural number whose cube lies below that radicand and whose successor cube lies strictly above it.",
+      "definitions": "The even branch takes the current state as the radicand. The relation chooses the unique natural number whose cube lies below that radicand and whose successor cube lies strictly above it.",
+      "dependencies": "The exact Lean target elaborates. The independent Lean bridge uses Mathlib natural root inequalities and the monotonicity of cubing nonnegative reals.",
+      "hypotheses": "The stated parity test is applied to the current natural state before every step. The initial state must be positive.",
+      "nonvacuity": "For example the even state eight maps to two, and the next even step sends two to one. Both relations use the specified mathematical floor.",
+      "quantifiers": "The start ranges over every positive natural number with no upper bound.",
+      "scope_and_credit": "The fixed OEIS text and revision history identify the map and its authors. The first sentence is the universal conjecture, while the next sentence records a finite test.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The positive start one can use zero steps. In the exact-cube case the lower inequality is inclusive while the upper comparison is strict.",
+      "clause": "odd",
+      "conclusion": "The target requires some finite hitting index for one using the exact root inequalities. The odd branch takes the fourth power of the current state before taking the cube root. For a nonnegative state the floor of that root equals the floor of the real power with exponent four thirds.",
+      "definitions": "The odd branch takes the fourth power of the current state before taking the cube root. For a nonnegative state the floor of that root equals the floor of the real power with exponent four thirds.",
+      "dependencies": "The exact Lean target elaborates. The independent Lean bridge uses Mathlib natural root inequalities and the monotonicity of cubing nonnegative reals.",
+      "hypotheses": "The stated parity test is applied to the current natural state before every step. The initial state must be positive.",
+      "nonvacuity": "For example the even state eight maps to two, and the next even step sends two to one. Both relations use the specified mathematical floor.",
+      "quantifiers": "The start ranges over every positive natural number with no upper bound.",
+      "scope_and_credit": "The fixed OEIS text and revision history identify the map and its authors. The first sentence is the universal conjecture, while the next sentence records a finite test.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The positive start one can use zero steps. In the exact-cube case the lower inequality is inclusive while the upper comparison is strict.",
+      "clause": "lower",
+      "conclusion": "The target requires some finite hitting index for one using the exact root inequalities. The weak inequality admits equality at a perfect cube. For example, an even input of eight has radicand eight, and output two satisfies the lower inequality with equality.",
+      "definitions": "The weak inequality admits equality at a perfect cube. For example, an even input of eight has radicand eight, and output two satisfies the lower inequality with equality.",
+      "dependencies": "The exact Lean target elaborates. The independent Lean bridge uses Mathlib natural root inequalities and the monotonicity of cubing nonnegative reals.",
+      "hypotheses": "The stated parity test is applied to the current natural state before every step. The initial state must be positive.",
+      "nonvacuity": "For example the even state eight maps to two, and the next even step sends two to one. Both relations use the specified mathematical floor.",
+      "quantifiers": "The start ranges over every positive natural number with no upper bound.",
+      "scope_and_credit": "The fixed OEIS text and revision history identify the map and its authors. The first sentence is the universal conjecture, while the next sentence records a finite test.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The positive start one can use zero steps. In the exact-cube case the lower inequality is inclusive while the upper comparison is strict.",
+      "clause": "upper",
+      "conclusion": "The target requires some finite hitting index for one using the exact root inequalities. The strict upper inequality rejects the preceding integer at a perfect cube. In the even input-eight example, output one fails because the cube of its successor is equal to the radicand.",
+      "definitions": "The strict upper inequality rejects the preceding integer at a perfect cube. In the even input-eight example, output one fails because the cube of its successor is equal to the radicand.",
+      "dependencies": "The exact Lean target elaborates. The independent Lean bridge uses Mathlib natural root inequalities and the monotonicity of cubing nonnegative reals.",
+      "hypotheses": "The stated parity test is applied to the current natural state before every step. The initial state must be positive.",
+      "nonvacuity": "For example the even state eight maps to two, and the next even step sends two to one. Both relations use the specified mathematical floor.",
+      "quantifiers": "The start ranges over every positive natural number with no upper bound.",
+      "scope_and_credit": "The fixed OEIS text and revision history identify the map and its authors. The first sentence is the universal conjecture, while the next sentence records a finite test.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The positive start one can use zero steps. In the exact-cube case the lower inequality is inclusive while the upper comparison is strict.",
+      "clause": "initial",
+      "conclusion": "The target requires some finite hitting index for one using the exact root inequalities. At the zero-step index the definition is precisely equality of the starting state with one, so the initial state one qualifies without taking any transition.",
+      "definitions": "At the zero-step index the definition is precisely equality of the starting state with one, so the initial state one qualifies without taking any transition.",
+      "dependencies": "The exact Lean target elaborates. The independent Lean bridge uses Mathlib natural root inequalities and the monotonicity of cubing nonnegative reals.",
+      "hypotheses": "The stated parity test is applied to the current natural state before every step. The initial state must be positive.",
+      "nonvacuity": "For example the even state eight maps to two, and the next even step sends two to one. Both relations use the specified mathematical floor.",
+      "quantifiers": "The start ranges over every positive natural number with no upper bound.",
+      "scope_and_credit": "The fixed OEIS text and revision history identify the map and its authors. The first sentence is the universal conjecture, while the next sentence records a finite test.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The positive start one can use zero steps. In the exact-cube case the lower inequality is inclusive while the upper comparison is strict.",
+      "clause": "step",
+      "conclusion": "The target requires some finite hitting index for one using the exact root inequalities. At a successor step, the relation first computes the unique next state from the current parity and requires the recursively defined hitting relation at the remaining step count.",
+      "definitions": "At a successor step, the relation first computes the unique next state from the current parity and requires the recursively defined hitting relation at the remaining step count.",
+      "dependencies": "The exact Lean target elaborates. The independent Lean bridge uses Mathlib natural root inequalities and the monotonicity of cubing nonnegative reals.",
+      "hypotheses": "The stated parity test is applied to the current natural state before every step. The initial state must be positive.",
+      "nonvacuity": "For example the even state eight maps to two, and the next even step sends two to one. Both relations use the specified mathematical floor.",
+      "quantifiers": "The start ranges over every positive natural number with no upper bound.",
+      "scope_and_credit": "The fixed OEIS text and revision history identify the map and its authors. The first sentence is the universal conjecture, while the next sentence records a finite test.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The positive start one can use zero steps. In the exact-cube case the lower inequality is inclusive while the upper comparison is strict.",
+      "clause": "positive",
+      "conclusion": "The target requires some finite hitting index for one using the exact root inequalities. The initial quantifier is over natural numbers and explicitly excludes zero. Subsequent states can exceed the initial state since the relation has no imposed cap during the orbit.",
+      "definitions": "The initial quantifier is over natural numbers and explicitly excludes zero. Subsequent states can exceed the initial state since the relation has no imposed cap during the orbit.",
+      "dependencies": "The exact Lean target elaborates. The independent Lean bridge uses Mathlib natural root inequalities and the monotonicity of cubing nonnegative reals.",
+      "hypotheses": "The stated parity test is applied to the current natural state before every step. The initial state must be positive.",
+      "nonvacuity": "For example the even state eight maps to two, and the next even step sends two to one. Both relations use the specified mathematical floor.",
+      "quantifiers": "The start ranges over every positive natural number with no upper bound.",
+      "scope_and_credit": "The fixed OEIS text and revision history identify the map and its authors. The first sentence is the universal conjecture, while the next sentence records a finite test.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The positive start one can use zero steps. In the exact-cube case the lower inequality is inclusive while the upper comparison is strict.",
+      "clause": "reaches",
+      "conclusion": "The target requires some finite hitting index for one using the exact root inequalities. The conclusion asks for some natural step count with state one. It does not fix a step count or require the first hitting time since any hit suffices to settle the stated question.",
+      "definitions": "The conclusion asks for some natural step count with state one. It does not fix a step count or require the first hitting time since any hit suffices to settle the stated question.",
+      "dependencies": "The exact Lean target elaborates. The independent Lean bridge uses Mathlib natural root inequalities and the monotonicity of cubing nonnegative reals.",
+      "hypotheses": "The stated parity test is applied to the current natural state before every step. The initial state must be positive.",
+      "nonvacuity": "For example the even state eight maps to two, and the next even step sends two to one. Both relations use the specified mathematical floor.",
+      "quantifiers": "The start ranges over every positive natural number with no upper bound.",
+      "scope_and_credit": "The fixed OEIS text and revision history identify the map and its authors. The first sentence is the universal conjecture, while the next sentence records a finite test.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "bcf537657e6432d5e98012ebfe90d80ae7ac8d11c1d9caa52daa778baa38ac32",
+  "repository": "lean4human/L4H-20261225-001932-0D0F-JugglerCubeRootConvergence",
+  "reviewer_operation": "site-review-nCh7ZcNUvAUh4bQXs9-k5iUoDK08kGAdk8s7q2vzOWE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The first sentence of line seven asserts eventual arrival for every positive starting value. The bilingual statement and the Lean proposition have the same domain, parity branches, zero-step convention, and unbounded existential step count. The mathematical equivalence of the relation and the iterated integer-root function, together with the real floor characterization of the next step, was checked in Lean.",
+  "source_digest": "958a53f51f77d77b26618c9604d5779de5e5898edd9655a9918f98bb090e2c21",
+  "target_id": "proposition"
+}
